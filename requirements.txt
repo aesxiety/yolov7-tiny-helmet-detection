@@ -1,0 +1,6 @@
+# Untuk menjalankan webcam_helmet.py secara lokal.
+# Dependensi YOLOv7 lainnya ada di yolov7/requirements.txt (lihat README).
+torch
+torchvision
+numpy
+opencv-python

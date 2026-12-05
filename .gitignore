@@ -1,0 +1,17 @@
+# environment & cache
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# clone upstream, ambil ulang sesuai README
+yolov7/
+
+# duplikat terkompresi dari file .pt
+*.zip
+
+# hasil webcam_helmet.py
+capture_*.jpg
+
+# rahasia
+.env
